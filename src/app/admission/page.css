@@ -1,0 +1,357 @@
+.admission-hero {
+  background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-darkblue) 100%);
+  color: var(--neutral-white);
+  padding: var(--spacing-2xl) 0;
+  text-align: center;
+}
+
+.admission-hero h1 {
+  color: var(--neutral-white);
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.admission-hero p {
+  color: var(--accent-gold);
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--primary-navy);
+  margin-bottom: var(--spacing-xl);
+  position: relative;
+  padding-bottom: var(--spacing-lg);
+  font-size: 2rem;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: var(--accent-gold);
+}
+
+/* =========================
+   PROCESS TIMELINE (UPDATED)
+   ========================= */
+.process-timeline {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: var(--spacing-lg);
+
+  /* ✅ FIX: make all cards equal height */
+  align-items: stretch; /* was start */
+
+  margin: var(--spacing-xl) 0;
+}
+
+.process-step {
+  background: var(--neutral-light-gray);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  position: relative;
+  border-top: 4px solid var(--primary-lightblue);
+
+  /* ✅ FIX: make each card full height + proper layout */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background-color: var(--accent-gold);
+  color: var(--primary-navy);
+  border-radius: 50%;
+  font-size: 1.5rem;
+  font-weight: 900;
+  margin-bottom: var(--spacing-md);
+
+  /* small polish */
+  flex: 0 0 auto;
+}
+
+.process-step h3 {
+  color: var(--primary-navy);
+  margin-bottom: var(--spacing-sm);
+  flex: 0 0 auto;
+}
+
+.process-step p {
+  margin: 0;
+  color: var(--neutral-dark-gray);
+  font-size: 0.95rem;
+  line-height: 1.5;
+
+  /* ✅ FIX: stretch description area so all cards equal */
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+}
+
+.timeline-divider {
+  display: none;
+}
+
+/* DOCUMENTS */
+.docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin: var(--spacing-xl) 0;
+}
+
+.doc-item {
+  background: var(--neutral-white);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--neutral-gray);
+  transition: all var(--transition-smooth);
+  text-align: center;
+}
+
+.doc-item:hover {
+  border-color: var(--primary-lightblue);
+  box-shadow: var(--shadow-lg);
+}
+
+.doc-item h3 {
+  color: var(--primary-navy);
+  margin-bottom: var(--spacing-sm);
+}
+
+.doc-item p {
+  margin: 0;
+  color: var(--neutral-dark-gray);
+  font-size: 0.95rem;
+}
+
+/* FEE STRUCTURE */
+.fee-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.fee-category {
+  color: var(--primary-navy);
+  font-size: 1.3rem;
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 3px solid var(--accent-gold);
+}
+
+.fee-table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.fee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--neutral-white);
+}
+
+.fee-table thead {
+  background: var(--primary-navy);
+  color: var(--neutral-white);
+}
+
+.fee-table th {
+  padding: var(--spacing-md);
+  text-align: left;
+  font-weight: 700;
+  border-bottom: 2px solid var(--accent-gold);
+}
+
+.fee-table td {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--neutral-gray);
+  color: var(--neutral-text);
+}
+
+.fee-table tr:hover {
+  background-color: var(--neutral-light-gray);
+}
+
+.fee-info {
+  background: linear-gradient(135deg, #e8f5f0, #c8e6e1);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  border-left: 5px solid var(--primary-lightblue);
+}
+
+.fee-info h3 {
+  color: var(--primary-navy);
+  margin-bottom: var(--spacing-lg);
+}
+
+.included-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.included-item {
+  background: var(--neutral-white);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  color: var(--primary-navy);
+  font-weight: 600;
+  border-left: 3px solid var(--success-green);
+}
+
+/* SCHOLARSHIPS */
+.scholarship-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-lg);
+  margin: var(--spacing-xl) 0;
+}
+
+.scholarship-card {
+  background: var(--neutral-white);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  border-top: 4px solid var(--accent-gold);
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-smooth);
+  text-align: center;
+}
+
+.scholarship-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.scholarship-card h3 {
+  color: var(--primary-navy);
+  font-size: 1.1rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.scholarship-card p {
+  margin: 0;
+  color: var(--neutral-dark-gray);
+  line-height: 1.5;
+}
+
+/* PAYMENT OPTIONS */
+.payment-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin: var(--spacing-xl) 0;
+}
+
+.payment-method {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  border-left: 4px solid var(--primary-lightblue);
+  text-align: center;
+}
+
+.payment-method h3 {
+  color: var(--primary-navy);
+  margin-bottom: var(--spacing-sm);
+}
+
+.payment-method p {
+  margin: 0;
+  color: var(--neutral-text);
+  font-size: 0.95rem;
+}
+
+.cta-admission {
+  text-align: center;
+  padding: var(--spacing-xl);
+}
+
+.cta-admission h2 {
+  color: var(--neutral-white);
+  font-size: 2rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-admission p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.05rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.cta-buttons-admission {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-buttons-admission a {
+  font-size: 1rem;
+  padding: 0.9rem 2rem;
+}
+
+@media (max-width: 768px) {
+  .admission-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .process-timeline {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    align-items: stretch; /* keep equal height */
+  }
+
+  .fee-table {
+    font-size: 0.9rem;
+  }
+
+  .fee-table th,
+  .fee-table td {
+    padding: var(--spacing-sm);
+  }
+
+  .cta-buttons-admission {
+    flex-direction: column;
+  }
+
+  .cta-buttons-admission a {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .admission-hero h1 {
+    font-size: 1.4rem;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+  }
+
+  .process-step h3 {
+    font-size: 1rem;
+  }
+
+  .fee-category {
+    font-size: 1.1rem;
+  }
+
+  .cta-admission h2 {
+    font-size: 1.4rem;
+  }
+}

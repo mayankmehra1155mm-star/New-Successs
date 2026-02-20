@@ -1,0 +1,391 @@
+/* ===== HERO SECTION ===== */
+.hero {
+  background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-darkblue) 100%);
+  color: var(--neutral-white);
+  padding: var(--spacing-2xl) 0;
+  text-align: center;
+}
+
+.hero-content {
+  margin-bottom: var(--spacing-xl);
+}
+
+.hero-title {
+  font-size: 3rem;
+  color: var(--neutral-white);
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.2;
+}
+
+.hero-title .highlight {
+  color: var(--accent-gold);
+  font-weight: 900;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: var(--spacing-xl);
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-cta {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: var(--spacing-xl);
+}
+
+.hero-cta button,
+.hero-cta a {
+  font-size: 1.1rem;
+  padding: 1rem 2rem;
+}
+
+.hero-trust-badges {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+}
+
+.badge-item {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: 20px;
+  color: var(--accent-gold);
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+}
+
+/* ===== SECTION STYLES ===== */
+.section-title {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+  position: relative;
+  padding-bottom: var(--spacing-lg);
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: var(--accent-gold);
+  border-radius: 2px;
+}
+
+/* ===== COURSES CARDS ===== */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  height: 100%;
+  text-decoration: none;
+  transition: all var(--transition-smooth);
+  border-left: 5px solid;
+  color: inherit;
+}
+
+.course-card.foundation {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-left-color: #4caf50;
+}
+
+.course-card.board {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  border-left-color: #2196f3;
+}
+
+.course-card.advanced {
+  background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+  border-left-color: #9c27b0;
+}
+
+.course-header {
+  margin-bottom: var(--spacing-md);
+}
+
+.course-header h3 {
+  margin-bottom: var(--spacing-xs);
+  color: var(--primary-navy);
+}
+
+.course-class {
+  color: var(--accent-gold);
+  font-weight: 700;
+  margin: 0;
+}
+
+.course-body {
+  flex-grow: 1;
+  margin-bottom: var(--spacing-md);
+}
+
+.course-body p {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--neutral-text);
+}
+
+.course-footer {
+  margin-top: var(--spacing-md);
+}
+
+.course-link {
+  color: var(--primary-navy);
+  font-weight: 700;
+  display: inline-block;
+  transition: all var(--transition-smooth);
+}
+
+.course-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.course-card:hover .course-link {
+  color: var(--accent-gold);
+  transform: translateX(5px);
+}
+
+/* ===== STATS SECTION ===== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.stat-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-card h3 {
+  font-size: 2.5rem;
+  color: var(--accent-gold);
+  margin-bottom: var(--spacing-sm);
+}
+
+.stat-card p {
+  color: var(--neutral-white);
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.testimonial-card {
+  background: var(--neutral-white);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  border-left: 4px solid var(--accent-gold);
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-smooth);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.stars {
+  display: block;
+  font-size: 1.2rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.testimonial-card p {
+  margin-bottom: var(--spacing-sm);
+  font-style: italic;
+  color: var(--neutral-text);
+}
+
+.testimonial-author {
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin: 0;
+  font-style: normal;
+  font-size: 0.9rem;
+}
+
+/* ===== FAQs ===== */
+.faq-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.faq-item {
+  background: var(--neutral-white);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--neutral-gray);
+  transition: all var(--transition-smooth);
+}
+
+.faq-item:hover {
+  border-color: var(--accent-gold);
+  box-shadow: var(--shadow-md);
+}
+
+.faq-item h4 {
+  color: var(--primary-navy);
+  margin-bottom: var(--spacing-sm);
+}
+
+.faq-item p {
+  margin: 0;
+  color: var(--neutral-dark-gray);
+  line-height: 1.6;
+}
+
+/* ===== FINAL CTA ===== */
+.cta-final {
+  text-align: center;
+  padding: var(--spacing-xl);
+}
+
+.cta-final h2 {
+  color: var(--neutral-white);
+  font-size: 2.2rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-final p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.cta-buttons {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-buttons a {
+  font-size: 1.05rem;
+  padding: 1rem 2rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-cta {
+    gap: var(--spacing-sm);
+  }
+
+  .hero-cta button,
+  .hero-cta a {
+    font-size: 0.95rem;
+    padding: 0.75rem 1.5rem;
+    flex: 1;
+  }
+
+  .hero-trust-badges {
+    gap: var(--spacing-sm);
+  }
+
+  .badge-item {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: 0.85rem;
+  }
+
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-container {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card h3 {
+    font-size: 2rem;
+  }
+
+  .cta-final h2 {
+    font-size: 1.6rem;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .cta-buttons a {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .hero-title {
+    font-size: 1.4rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+  }
+
+  .hero-cta button,
+  .hero-cta a {
+    width: 100%;
+  }
+
+  .hero-trust-badges {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+
+  .testimonial-card,
+  .faq-item {
+    padding: var(--spacing-md);
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+  }
+
+  .stat-card {
+    padding: var(--spacing-md);
+  }
+}

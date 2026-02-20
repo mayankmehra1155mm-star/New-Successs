@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="admin-body">
+  <div class="card">
+    <h1>Admin Login</h1>
+
+    <form id="loginForm" class="form" autocomplete="on">
+      <label>
+        Email
+        <input type="email" id="email" placeholder="Enter admin email" required autocomplete="username" />
+      </label>
+
+      <label>
+        Password
+        <input type="password" id="password" placeholder="Enter password" required autocomplete="current-password" />
+      </label>
+
+      <button class="btn" type="submit">Login</button>
+      <p id="msg" class="msg"></p>
+    </form>
+
+    <p class="hint">If you forgot credentials, contact the website developer.</p>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

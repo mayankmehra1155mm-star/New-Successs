@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="admin-body" data-protected="true">
+
+  <header class="topbar">
+    <div>
+      <h2 class="brand">New Success Career Institute</h2>
+      <p class="sub">Admin Dashboard</p>
+    </div>
+    <button id="logoutBtn" class="btn outline">Logout</button>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <button class="navBtn active" data-tab="courses">Courses</button>
+      <button class="navBtn" data-tab="notices">Notices</button>
+      <button class="navBtn" data-tab="results">Results</button>
+      <button class="navBtn" data-tab="enquiries">Enquiries</button>
+    </aside>
+
+    <section class="content">
+
+      <!-- OVERVIEW STATS (Visible on all tabs) -->
+      <div class="stats">
+        <div class="statCard">
+          <h4>Total Courses</h4>
+          <p id="statCourses">0</p>
+        </div>
+        <div class="statCard">
+          <h4>Total Notices</h4>
+          <p id="statNotices">0</p>
+        </div>
+        <div class="statCard">
+          <h4>Total Results</h4>
+          <p id="statResults">0</p>
+        </div>
+        <div class="statCard">
+          <h4>Total Enquiries</h4>
+          <p id="statEnquiries">0</p>
+        </div>
+      </div>
+
+      <!-- COURSES -->
+      <div class="tab active" id="courses">
+        <div class="sectionHead">
+          <div>
+            <h3>Courses (Add / Edit / Delete)</h3>
+            <p class="muted">These courses appear on your website automatically.</p>
+          </div>
+        </div>
+
+        <form id="courseForm" class="gridForm">
+          <input type="hidden" id="courseId" />
+          <input id="courseTitle" placeholder="Course Title (e.g., Class 10 Maths)" required />
+          <input id="courseFee" placeholder="Fee (e.g., 4999)" required />
+          <input id="courseBatch" placeholder="Batch Time (e.g., 6–7 PM)" required />
+          <button class="btn" type="submit">Save</button>
+          <button class="btn outline" type="button" id="courseReset">Reset</button>
+        </form>
+
+        <div class="tableWrap">
+          <table class="table" id="coursesTable">
+            <thead>
+              <tr>
+                <th>Title</th>
+                <th>Fee</th>
+                <th>Batch</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- NOTICES -->
+      <div class="tab" id="notices">
+        <div class="sectionHead">
+          <div>
+            <h3>Notices (Add / Delete)</h3>
+            <p class="muted">Notices will show on your public website.</p>
+          </div>
+        </div>
+
+        <form id="noticeForm" class="gridForm">
+          <input type="hidden" id="noticeId" />
+          <input id="noticeTitle" placeholder="Notice Title" required />
+          <input id="noticeDate" type="date" required />
+          <button class="btn" type="submit">Publish</button>
+          <button class="btn outline" type="button" id="noticeReset">Reset</button>
+        </form>
+
+        <div class="tableWrap">
+          <table class="table" id="noticesTable">
+            <thead>
+              <tr>
+                <th>Title</th>
+                <th>Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- RESULTS -->
+      <div class="tab" id="results">
+        <div class="sectionHead">
+          <div>
+            <h3>Results (Add / Delete)</h3>
+            <p class="muted">Student results will show on the website automatically.</p>
+          </div>
+        </div>
+
+        <form id="resultForm" class="gridForm">
+          <input type="hidden" id="resultId" />
+          <input id="studentName" placeholder="Student Name" required />
+          <input id="studentClass" placeholder="Class (e.g., 12)" required />
+          <input id="studentPercent" placeholder="Percentage (e.g., 92.5)" required />
+          <button class="btn" type="submit">Save</button>
+          <button class="btn outline" type="button" id="resultReset">Reset</button>
+        </form>
+
+        <div class="tableWrap">
+          <table class="table" id="resultsTable">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Class</th>
+                <th>%</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ENQUIRIES -->
+      <div class="tab" id="enquiries">
+        <div class="sectionHead">
+          <div>
+            <h3>Enquiries (Read / Delete)</h3>
+            <p class="muted">Tip: Website form enquiries sync here automatically.</p>
+          </div>
+
+          <div class="enqTools">
+            <input id="searchEnquiry" class="input" placeholder="Search name / phone / message..." />
+            <button class="btn outline" id="exportEnquiries">Export CSV</button>
+            <button class="btn outline danger" id="clearEnquiries">Clear All</button>
+          </div>
+        </div>
+
+        <div class="tableWrap">
+          <table class="table" id="enquiriesTable">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Message</th>
+                <th>Time</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="enqBottom">
+          <button class="btn outline danger" id="seedEnquiries">Add Sample Enquiry</button>
+          <p class="muted">WhatsApp button will open chat instantly.</p>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
